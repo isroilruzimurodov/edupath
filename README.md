@@ -196,6 +196,26 @@ src/
 └── middleware.ts            # Auth session refresh + route protection
 ```
 
+## Database Schema
+
+Defined in `supabase/migrations/001_initial.sql`:
+
+| Table | Purpose |
+|-------|---------|
+| `users` | Account record and role (`student`, `organizer`, `company`, `mentor`, `admin`) |
+| `student_profiles` | Extended student details: school, grade, interests, resume |
+| `volunteer_listings` | Volunteer opportunities posted by organizers |
+| `internship_listings` | Internship programs posted by companies |
+| `applications` | Student applications to either listing type, with status history |
+| `mentor_profiles` | Mentor bio, expertise, rate, and weekly availability |
+| `mentor_bookings` | Session requests between students and mentors |
+| `video_lessons` | Curated video library entries |
+| `scholarships` | Scholarship database entries |
+| `notifications` | In-app notifications for application and booking events |
+
+Access is enforced with Supabase Row Level Security, so the anon key is safe
+in the browser — add or change policies in the same migration file.
+
 ## AI System Prompt
 
 The EduPath AI advisor responds in Uzbek or English based on the student's language:
