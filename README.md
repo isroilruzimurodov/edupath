@@ -261,6 +261,29 @@ npm run build
 npm start
 ```
 
+## Troubleshooting
+
+**Auth redirects to the wrong URL after login**
+`NEXT_PUBLIC_APP_URL` is used to build the OAuth callback. Set it to your
+deployed origin in production, and add that origin to Supabase →
+Authentication → URL Configuration → Redirect URLs.
+
+**Resume upload fails with a storage error**
+The `resumes` bucket does not exist yet, or is private. Create it in
+Supabase → Storage and confirm the upload policy allows authenticated users.
+
+**Emails never arrive**
+`RESEND_FROM_EMAIL` must use a domain verified in Resend. Unverified domains
+are rejected at send time — check the Resend dashboard logs for the reason.
+
+**AI chat returns a 500**
+Usually a missing or expired `ANTHROPIC_API_KEY`, or no credit on the
+Anthropic account. Check the server logs for the API error body.
+
+**Rows come back empty even though data exists**
+Row Level Security is blocking the query. Confirm the signed-in user's role
+matches what the policy expects in `supabase/migrations/001_initial.sql`.
+
 ## Contributing
 
 Pull requests welcome! Please open an issue first to discuss major changes.
