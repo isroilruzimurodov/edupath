@@ -9,6 +9,23 @@
 
 **[→ Live demo](https://edupath-two.vercel.app)**
 
+## Contents
+
+- [Why EduPath](#why-edupath)
+- [Tech Stack](#tech-stack)
+- [Features](#features)
+- [User Roles](#user-roles)
+- [Getting Started](#getting-started)
+- [Scripts](#scripts)
+- [Project Structure](#project-structure)
+- [AI System Prompt](#ai-system-prompt)
+- [Business Logic](#business-logic)
+- [Deployment](#deployment)
+- [Troubleshooting](#troubleshooting)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## Tech Stack
 
 | Layer | Technology |
