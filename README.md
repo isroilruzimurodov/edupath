@@ -26,6 +26,16 @@
 - [Contributing](#contributing)
 - [License](#license)
 
+## Why EduPath
+
+Students applying from Uzbekistan to universities abroad face three recurring problems:
+
+1. **Extracurriculars are hard to find.** Volunteer programs and internships exist, but they are scattered across Telegram channels and word of mouth, with no way to tell which are real.
+2. **There is almost no application guidance.** Essays, recommendation letters, and F-1 interviews are unfamiliar territory, and private consultants are out of reach for most families.
+3. **Nobody who has done it is reachable.** Students who already got in are the best source of advice, and there is no structured way to reach them.
+
+EduPath puts verified opportunities, affordable mentorship, and AI-assisted application guidance in one place — in Uzbek and English.
+
 ## Tech Stack
 
 | Layer | Technology |
