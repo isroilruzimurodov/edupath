@@ -146,6 +146,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) 🚀
 
+## Scripts
+
+| Command | What it does |
+|---------|--------------|
+| `npm run dev` | Start the dev server with hot reload on port 3000 |
+| `npm run build` | Production build — run this before deploying to catch type errors |
+| `npm start` | Serve the production build (requires `npm run build` first) |
+| `npm run lint` | Run ESLint with the Next.js config |
+
 ## Project Structure
 
 ```
