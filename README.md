@@ -107,6 +107,18 @@ RESEND_FROM_EMAIL=noreply@edupath.uz
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
+| Variable | Where to find it | Notes |
+|----------|------------------|-------|
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase → Project Settings → API | Safe to expose to the browser |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase → Project Settings → API | Safe to expose; RLS policies enforce access |
+| `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API | **Secret.** Bypasses RLS — server-side only, never prefix with `NEXT_PUBLIC_` |
+| `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com) → API Keys | **Secret.** Used by the AI advisor route |
+| `RESEND_API_KEY` | [resend.com](https://resend.com) → API Keys | **Secret.** Used for application and booking emails |
+| `RESEND_FROM_EMAIL` | Your verified Resend domain | Must be a domain verified in Resend, or sends will fail |
+| `NEXT_PUBLIC_APP_URL` | — | Used to build links in emails and OAuth callbacks; set to the deployed URL in production |
+
+> `.env.local` is gitignored. Never commit real keys — rotate immediately if one is pushed.
+
 ### 3. Database Setup
 
 Run the migration in your Supabase SQL Editor:
