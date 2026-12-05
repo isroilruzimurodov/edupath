@@ -5,7 +5,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
 **[→ Live demo](https://edupath-two.vercel.app)**
 
@@ -74,10 +74,14 @@ EduPath puts verified opportunities, affordable mentorship, and AI-assisted appl
 
 ### Prerequisites
 
-- Node.js 18+ (install via `brew install node`)
+- **Node.js 18.18 or newer** (20 LTS recommended) — required by Next.js 15 and React 19.
+  Download from [nodejs.org](https://nodejs.org), or use a version manager:
+  [nvm](https://github.com/nvm-sh/nvm) (macOS/Linux), [fnm](https://github.com/Schniz/fnm), or [nvm-windows](https://github.com/coreybutler/nvm-windows).
 - A [Supabase](https://supabase.com) project
 - An [Anthropic](https://console.anthropic.com) API key
 - A [Resend](https://resend.com) account (for emails)
+
+Check your version with `node --version` before starting.
 
 ### 1. Install Dependencies
 
