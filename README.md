@@ -2,6 +2,13 @@
 
 > **Your gateway to global opportunities** — A platform empowering Uzbek high school students to find extracurricular activities, internships, mentors, and AI-powered guidance for international university applications.
 
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+
+**[→ Live demo](https://edupath-two.vercel.app)**
+
 ## Tech Stack
 
 | Layer | Technology |
