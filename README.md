@@ -18,11 +18,11 @@
 - [Getting Started](#getting-started)
 - [Scripts](#scripts)
 - [Project Structure](#project-structure)
+- [Database Schema](#database-schema)
 - [AI System Prompt](#ai-system-prompt)
 - [Business Logic](#business-logic)
 - [Deployment](#deployment)
 - [Troubleshooting](#troubleshooting)
-- [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [License](#license)
 
