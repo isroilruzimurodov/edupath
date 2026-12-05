@@ -286,7 +286,29 @@ matches what the policy expects in `supabase/migrations/001_initial.sql`.
 
 ## Contributing
 
-Pull requests welcome! Please open an issue first to discuss major changes.
+Pull requests are welcome. For anything beyond a small fix, open an issue
+first so we can agree on the approach before you write code.
+
+1. Fork the repo and branch from `main` — `git checkout -b fix/mentor-booking-timezone`
+2. Make your change, then run `npm run lint` and `npm run build`; both must pass
+3. Write commit messages in the form `type: summary` — `feat:`, `fix:`, `docs:`,
+   `refactor:`, `chore:`
+4. Open a pull request describing what changed and how you tested it
+
+Two things to keep in mind:
+
+- **Never commit secrets.** Keys belong in `.env.local`, which is gitignored.
+- **Database changes go in a migration**, not applied by hand in the Supabase
+  dashboard, so other contributors can reproduce your schema.
+
+Bug reports and feature ideas are just as useful as code — open an issue.
+
+## License
+
+No license file has been added yet, so the default applies: the author retains
+all rights, and the code is not licensed for reuse despite the repository being
+public. If you would like others to build on EduPath, add a `LICENSE` file —
+[choosealicense.com](https://choosealicense.com) is a good starting point.
 
 ---
 
